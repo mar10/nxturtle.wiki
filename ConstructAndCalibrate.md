@@ -55,7 +55,7 @@ turtle.set_tacho_units_per_degree(correction * tachoPerDegree)
 Calibrating the pen
 
 Because the pen may be controlled in many different ways, we have to define a litte control function and pass it to the turtle at startup.
-The only assumption here is that the pen motor is attached to port C.
+The only assumption here is that the pen motor is attached to port A.
 
 Example:
 ```py
