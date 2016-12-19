@@ -3,8 +3,8 @@ However, in order to run with NXTurtle it should meet some requirements:
 
 - It should have two wheels on motor B (left) and C (right) respectively.
 - It must be able to turn in-place, so when both wheels are spinned in opposite directions, the turtle should rotate about its center.
-- It should have a pen that can be raised/lowered using motor C.
-- The pen should be centered between the wheels, so it will stay at its position when the turtles turns.
+- It should have a pen that can be raised/lowered using motor A.
+- The pen should be centered between the wheels, so it will stay at its position when the turtle turns.
 
 One example:
 
