@@ -1,13 +1,11 @@
-# Introduction
+NXTurtle is an extension to the 
+[Turtle graphics for Tk](http://docs.python.org/library/turtle.html)
+module that comes with Python.
+Therefore programming NXTurtle is very similar to programming the standard turtle module.
+So, first you might want to read the [introduction to the turtle graphics](https://docs.python.org/2/library/turtle.html) module.
 
-NXTurtle is an extension to the Turtle graphics for Tk module that comes with Python. Therefore programming NXTurtle is very similar to programming the standard turtle module.
-
-So, first you might want to read the introduction to the turtle graphics module.
-
-Have you read it? Fine.
-
-So you know how to use common functions, like
-`turtle.forward()`, `turtle.back()`, `turtle.left()`, `turtle.right()`
+Have you read it? Fine, so you know how to use common functions, like
+`turtle.forward()`, `turtle.back()`, `turtle.left()`, and `turtle.right()`.
 
 There are some differences though:
 
@@ -119,12 +117,12 @@ turtle.disconnect()
 
 This is how it looks like in action
 
-http://www.youtube.com/watch?feature=player_embedded&v=5xIK6iFTDzM' target='_blank'>http://img.youtube.com/vi/5xIK6iFTDzM/0.jpg' width='425' height=344 />
+[![Demo Video](https://img.youtube.com/vi/5xIK6iFTDzM/0.jpg)](http://www.youtube.com/watch?v=5xIK6iFTDzM)
 
 
 ## Using brick commands
 
-Here we are using some functions that separate NXTurtle from a plain http://en.wikipedia.org/wiki/Logo_%28programming_language%29'>Logo turtle ;-)
+Here we are using some functions that separate NXTurtle from a [plain Logo turtle](http://en.wikipedia.org/wiki/Logo_%28programming_language%29) ;-)
 
 ```py
 from nxturtle import NXTurtle
@@ -172,7 +170,7 @@ turtle.disconnect()
 
 ## Attaching sensors
 
-A very simple example. Please refer to NXT-Python for details.
+A very simple example. Please refer to [NXT-Python](https://github.com/eelviny/nxt-python) for details.
 
 ```py
 from nxturtle import NXTurtle
