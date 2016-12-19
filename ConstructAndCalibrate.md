@@ -1,5 +1,3 @@
-# Build a robot turtle
-
 You can build your [LEGO Mindstorms NXT](https://www.lego.com/en-us/mindstorms/?domainredir=mindstorms.lego.com) turtle any way you like.
 However, in order to run with NXTurtle it should meet some requirements:
 
